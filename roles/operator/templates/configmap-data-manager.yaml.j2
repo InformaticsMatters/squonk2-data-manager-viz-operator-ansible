@@ -57,7 +57,8 @@ data:
     path = /idle
     port = 5170
     terminate_after = {{ svo_idle_terminate_after }}
-
+    [versioning]
+    expose = no
     [info]
     name = Squonk Visualisation
     description = Create a Squonk Viz instance allowing you to explore and manipulate your data with a wide range of interactive visualisations
@@ -74,7 +75,7 @@ data:
           "title": "Viz application version",
           "description": "The choice of viz application version.",
           "type": "string",
-          "enum": ["0.10.0"]
+          "enum": ["1.1.1"]
         }
       }
     }
